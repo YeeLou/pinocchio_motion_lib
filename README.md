@@ -39,7 +39,7 @@ pinocchio
 1. **Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone git@github.com:YeeLou/pinocchio_motion_lib.git
 cd pinocchio_motion_lib
 ```
 
@@ -49,12 +49,6 @@ Recommended: Install Pinocchio using conda:
 
 ```bash
 conda install pinocchio -c conda-forge
-```
-
-Or use pip (requires pre-installed system dependencies):
-
-```bash
-pip install pin
 ```
 
 3. **Install other dependencies**
@@ -181,6 +175,7 @@ print(f"Joint positions: {joint_positions}")
 link_name = "pelvis_contour_link"
 frame_tf = robot.cal_frame_transform(link_name, 'universe')
 print(f"Frame position: {frame_tf.translation}")
+print(f"Frame rotation matrix: {frame_tf.rotation}")
 ```
 
 ## API Documentation
@@ -228,12 +223,6 @@ robot = PinocchioModel(model_file)
 
 - `cal_joint_transform(joint_name, frame_name)`: Calculate joint transformation
 - `cal_frame_transform(frame_name, target_frame_name)`: Calculate frame transformation
-
-##### Center of Pressure and Support
-
-- `cal_cop_position(lf_cop, rf_cop, lf_weight, rf_weight, frame_name)`: Calculate center of pressure
-- `cal_bos_position(support)`: Calculate base of support position
-- `distance_to_ideal_region(p, support)`: Calculate distance from point to ideal support region
 
 ### Utility Functions
 

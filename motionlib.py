@@ -668,6 +668,7 @@ if __name__ == "__main__":
     robot.update_frame_placement()
     
     frame_tf = robot.cal_frame_transform(link_name, 'universe')
-    print(frame_tf.translation)  # (3,)
+    print(f"Frame position: {frame_tf.translation}")
+    print(f"Frame rotation matrix: {frame_tf.rotation}")
 
     
