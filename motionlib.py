@@ -647,7 +647,7 @@ def compute_mat_err(R_cur, R_tar, use_log=False):
     return r_err
 
 if __name__ == "__main__":
-    robot_model_file = "/home/louie/workspace/TWIST/assets/g1/g1_custom_collision_with_fixed_hand.urdf"
+    robot_model_file = "assets/g1/g1_custom_collision_with_fixed_hand.urdf"
     fulljoint_name = [
         "left_hip_pitch_joint","left_hip_roll_joint","left_hip_yaw_joint","left_knee_joint","left_ankle_pitch_joint","left_ankle_roll_joint",
         "right_hip_pitch_joint","right_hip_roll_joint","right_hip_yaw_joint","right_knee_joint","right_ankle_pitch_joint","right_ankle_roll_joint",
