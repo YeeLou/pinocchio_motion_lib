@@ -219,7 +219,7 @@ def rotation_matrix_to_quaternion(R: torch.Tensor) -> torch.Tensor:
         R: torch.Tensor，形状 (B, 3, 3) 的旋转矩阵，要求为正交矩阵且行列式为 1。
     
     返回:
-        torch.Tensor: 形状 (B, 4) 的四元数，每一行为 [w, x, y, z]。
+        torch.Tensor: 形状 (B, 4) 的四元数，每一行为 [x, y, z, w]。
     """
     batch_size = R.shape[0]
     # 预分配结果四元数tensor
