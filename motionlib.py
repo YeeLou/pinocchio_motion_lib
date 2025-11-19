@@ -647,7 +647,7 @@ def compute_mat_err(R_cur, R_tar, use_log=False):
     return r_err
 
 if __name__ == "__main__":
-    robot_model_file = "assets/g1/g1_custom_collision_with_fixed_hand.urdf"
+    robot_model_file = "/home/louie/workspace/TWIST/assets/g1/g1_29dof_rev_1_0.urdf"
     fulljoint_name = [
         "left_hip_pitch_joint","left_hip_roll_joint","left_hip_yaw_joint","left_knee_joint","left_ankle_pitch_joint","left_ankle_roll_joint",
         "right_hip_pitch_joint","right_hip_roll_joint","right_hip_yaw_joint","right_knee_joint","right_ankle_pitch_joint","right_ankle_roll_joint",
@@ -668,6 +668,15 @@ if __name__ == "__main__":
     robot.update_frame_placement()
     
     frame_tf = robot.cal_frame_transform(link_name, 'universe')
+
+    # 获取所有的frame name
+    for i in range(robot.nframes):
+        print(f"[{i}]", robot.model.frames[i].name)
+
+    # 获取所有joint name
+    for i, name in enumerate(robot.model.names):
+            print(f"[{i}]", name)
+    
     print(f"Frame position: {frame_tf.translation}")
     print(f"Frame rotation matrix: {frame_tf.rotation}")
 

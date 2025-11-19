@@ -5,7 +5,7 @@ from os.path import dirname, join, abspath
 pinocchio_model_dir = join(dirname(dirname(str(abspath(__file__)))), "models")
  
 # You should change here to set up your own URDF file or just pass it as an argument of this example.
-urdf_filename = "assets/g1/g1_29dof_rev_1_0.urdf"
+urdf_filename = "/home/louie/workspace/TWIST/assets/g1/g1_29dof_rev_1_0.urdf"
  
 # Load the urdf model
 model = pinocchio.buildModelFromUrdf(urdf_filename)
